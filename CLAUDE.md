@@ -3,7 +3,13 @@
 Sparatutto AR multigiocatore per iPhone (nome provvisorio). Il piano completo è in `docs/PLAN.md`: leggilo prima di scrivere codice. I problemi trovati nel piano e le proposte ancora da approvare sono in `docs/analisi-piano.md`.
 
 ## Stato
-Fase 0 in corso. Il codice è stato scritto su Windows e **non è mai stato compilato**: il primo passo sul Mac è compilare ed eseguire i test (`docs/guida-fase0.md`). Aggiorna questa sezione quando lo stato cambia.
+Fase 0 in corso. Il codice è stato scritto su Windows e **non è mai stato compilato**: il primo passo è farlo compilare su GitHub Actions (`docs/guida-fase0.md`). Aggiorna questa sezione quando lo stato cambia.
+
+## Ambiente: nessun Mac
+Chi sviluppa ha solo Windows. Si compila con `.github/workflows/build.yml` su un Mac di GitHub; sugli iPhone si installa con TestFlight. Conseguenze:
+- Niente debugger né console di Xcode: ogni funzione AR o di rete deve mostrare a schermo, in modalità debug, i dati che servono a capire un errore.
+- I minuti Mac sono limitati: raggruppa le modifiche prima di un push.
+- Non chiedere passi manuali in Xcode. Chiavi e certificati Apple vanno solo nei Secrets di GitHub, inseriti da chi sviluppa.
 
 ## Regole
 1. Una fase alla volta. Non iniziarne una finché il "Fatto quando" della precedente non è confermato da chi sviluppa.
@@ -26,7 +32,7 @@ I numeri "[da tarare]" del piano sono punti di partenza. Quelli di gioco stanno 
 - `Packages/GameCore/`: logica e test.
 - `Config/Info.plist`: permessi. Sta fuori da `ARTag/` di proposito: dentro verrebbe copiato due volte e la compilazione fallirebbe. Se cambia il servizio Bonjour, aggiorna `NSBonjourServices`.
 
-## Comandi (solo su Mac)
+## Comandi (li esegue GitHub Actions, su Mac)
 ```sh
 swift test --package-path Packages/GameCore
 xcodebuild -project ARTag.xcodeproj -scheme ARTag -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build

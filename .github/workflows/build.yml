@@ -1,0 +1,30 @@
+name: Compila e prova
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Un nuovo invio annulla la compilazione precedente: i minuti Mac sono limitati.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test di GameCore
+        run: swift test --package-path Packages/GameCore
+      - name: Compila l'app (senza firma)
+        run: >
+          xcodebuild build
+          -project ARTag.xcodeproj
+          -scheme ARTag
+          -destination 'generic/platform=iOS'
+          CODE_SIGNING_ALLOWED=NO

@@ -1,43 +1,26 @@
-# Guida alla Fase 0: l'app su due iPhone
+# Guida alla Fase 0 senza Mac
 
-Questi passi si fanno su un **Mac**. I nomi dei menu possono cambiare un po' fra una versione di Xcode e l'altra. Se un passo dà errore, fermati e copia il messaggio a Claude.
+Il codice si scrive su Windows. GitHub mette a disposizione un Mac online che lo compila, e TestFlight (l'app di Apple per le versioni di prova) lo installa sugli iPhone. Un passo per volta: fermati e chiedi a Claude se qualcosa non torna.
 
-## 1. Preparare il Mac
-1. Installa **Xcode** dall'App Store del Mac. È un download grande.
-2. Aprilo una volta e accetta i componenti aggiuntivi, compreso il supporto per iOS.
-3. Copia sul Mac l'intera cartella `Shooting game`, comprese le parti nascoste (`.git`).
+## Parte A: compilare (gratis)
+1. Crea un account su https://github.com. La password la scegli tu e non va scritta in chat.
+2. Crea un nuovo repository chiamato `artag`: scegli **Private** e lascialo **vuoto**, senza README.
+3. Dai a Claude l'indirizzo del repository e il permesso di inviarci il codice. Si aprirà una finestra del browser per accedere a GitHub.
+4. Nella pagina del repository apri **Actions**: ogni invio compila l'app ed esegue i test.
 
-## 2. Eseguire i test
-Apri il Terminale nella cartella del progetto ed esegui:
+**Risultato atteso:** un segno di spunta verde. È possibile che la prima volta sia rosso, perché questo codice non è mai stato compilato: Claude legge l'errore e lo corregge.
 
-```sh
-swift test --package-path Packages/GameCore
-```
+**Costo:** un repository privato con il piano gratuito include 12 dollari al mese di uso. Un minuto di Mac costa 0,062 dollari, quindi circa 190 minuti al mese. Un repository pubblico non ha questo limite, ma chiunque vede il codice.
 
-**Risultato atteso:** tutti i test passano.
-
-## 3. Firmare l'app
-1. Fai doppio clic su `ARTag.xcodeproj`.
-2. In Xcode apri **Settings → Accounts** e accedi con il tuo account Apple.
-3. Nella colonna a sinistra clicca il progetto **ARTag** (icona blu), poi il target **ARTag**, poi **Signing & Capabilities**.
-4. In **Team** scegli il tuo nome con scritto "Personal Team".
-5. Se Xcode dice che l'identificativo non è disponibile, cambia `it.artag.prototipo` in qualcosa di unico, per esempio aggiungendo qualche lettera.
-
-## 4. Installare sul primo iPhone
-1. Collega l'iPhone al Mac con il cavo e tocca **Autorizza** sul telefono.
-2. In alto in Xcode scegli il tuo iPhone come destinazione.
-3. Sull'iPhone apri **Impostazioni → Privacy e sicurezza → Modalità sviluppatore** e attivala. Il telefono si riavvia. La voce compare solo dopo aver collegato il telefono a Xcode.
-4. In Xcode premi il pulsante **▶**.
-5. Se il telefono dice che lo sviluppatore non è autorizzato, apri **Impostazioni → Generali → VPN e gestione dispositivi**, tocca il tuo account e autorizzalo. Poi riapri l'app.
+## Parte B: installare sugli iPhone (99 dollari l'anno)
+1. Aggiorna tutti gli iPhone del gruppo alla **stessa versione di iOS**.
+2. Iscriviti all'Apple Developer Program: https://developer.apple.com/programs/. Bisogna essere maggiorenni.
+3. Avvisa Claude: insieme si prepara la firma e l'invio automatico a TestFlight. Le chiavi di Apple le inserisci tu nei "Secrets" di GitHub, mai in chat e mai nei file del progetto.
+4. Ogni giocatore installa **TestFlight** dall'App Store e accetta l'invito.
 
 **Risultato atteso:** lo schermo, in orizzontale, mostra "ARTag", "Fase 0: l'app funziona" e "GameCore collegato: 100 punti vita". L'app non chiede ancora camera o rete: è normale.
 
-## 5. Secondo iPhone
-Ripeti il punto 4 con l'altro telefono.
-
 ## Fatto quando
-- [ ] I test di `GameCore` passano
+- [ ] La compilazione su GitHub è verde e i test passano
 - [ ] L'app si apre sul primo iPhone
 - [ ] L'app si apre sul secondo iPhone
-
-Con l'account gratuito l'app scade dopo 7 giorni: basta ricollegare il telefono e premere di nuovo ▶.
