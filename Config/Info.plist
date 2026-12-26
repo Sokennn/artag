@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>La camera mostra la stanza in cui giochi e serve a mirare. Le immagini non lasciano il telefono.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>La rete locale serve a trovare gli altri giocatori vicini e a giocare insieme.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_artag._tcp</string>
+	</array>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arkit</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>
