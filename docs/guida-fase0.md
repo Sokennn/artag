@@ -8,7 +8,7 @@ Il codice si scrive su Windows. GitHub mette a disposizione un Mac online che lo
 3. Claude invia il codice da questo PC, già collegato a GitHub.
 4. Nella pagina del repository apri **Actions**: ogni invio compila l'app ed esegue i test.
 
-**Risultato atteso:** un segno di spunta verde. È possibile che la prima volta sia rosso, perché questo codice non è mai stato compilato: Claude legge l'errore e lo corregge.
+**Risultato atteso:** un segno di spunta verde. Raggiunto il 26 dicembre 2026.
 
 **Costo:** gratis e senza limite di minuti, perché il repository è pubblico. Se un giorno diventa privato, il piano gratuito copre circa 190 minuti di Mac al mese.
 
@@ -21,6 +21,6 @@ Il codice si scrive su Windows. GitHub mette a disposizione un Mac online che lo
 **Risultato atteso:** lo schermo, in orizzontale, mostra "ARTag", "Fase 0: l'app funziona" e "GameCore collegato: 100 punti vita". L'app non chiede ancora camera o rete: è normale.
 
 ## Fatto quando
-- [ ] La compilazione su GitHub è verde e i test passano
+- [x] La compilazione su GitHub è verde e i test passano
 - [ ] L'app si apre sul primo iPhone
 - [ ] L'app si apre sul secondo iPhone

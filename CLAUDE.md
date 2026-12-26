@@ -3,7 +3,7 @@
 Sparatutto AR multigiocatore per iPhone (nome provvisorio). Il piano completo è in `docs/PLAN.md`: leggilo prima di scrivere codice. I problemi trovati nel piano e le proposte ancora da approvare sono in `docs/analisi-piano.md`.
 
 ## Stato
-Fase 0 in corso. Il codice è stato scritto su Windows e **non è mai stato compilato**: il primo passo è farlo compilare su GitHub Actions (`docs/guida-fase0.md`). Aggiorna questa sezione quando lo stato cambia.
+Fase 0 in corso. Dal 26 dicembre 2026 il progetto compila su GitHub Actions e i test di `GameCore` passano. **Non è ancora mai stato provato su un iPhone**: manca la firma per TestFlight (`docs/guida-fase0.md`, Parte B). Aggiorna questa sezione quando lo stato cambia.
 
 ## Ambiente: nessun Mac
 Chi sviluppa ha solo Windows. Si compila con `.github/workflows/build.yml` su un Mac di GitHub; sugli iPhone si installa con TestFlight. Conseguenze:
