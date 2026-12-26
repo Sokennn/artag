@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 
-# Un nuovo invio annulla la compilazione precedente: i minuti Mac sono limitati.
+# Un nuovo invio annulla la compilazione precedente: conta solo il codice più recente.
 concurrency:
   group: build-${{ github.ref }}
   cancel-in-progress: true

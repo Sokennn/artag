@@ -8,7 +8,7 @@ Fase 0 in corso. Il codice è stato scritto su Windows e **non è mai stato comp
 ## Ambiente: nessun Mac
 Chi sviluppa ha solo Windows. Si compila con `.github/workflows/build.yml` su un Mac di GitHub; sugli iPhone si installa con TestFlight. Conseguenze:
 - Niente debugger né console di Xcode: ogni funzione AR o di rete deve mostrare a schermo, in modalità debug, i dati che servono a capire un errore.
-- I minuti Mac sono limitati: raggruppa le modifiche prima di un push.
+- Il repository (https://github.com/Sokennn/artag) è pubblico: niente email, chiavi o dati personali in file e commit.
 - Non chiedere passi manuali in Xcode. Chiavi e certificati Apple vanno solo nei Secrets di GitHub, inseriti da chi sviluppa.
 
 ## Regole

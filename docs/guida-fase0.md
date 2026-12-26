@@ -4,13 +4,13 @@ Il codice si scrive su Windows. GitHub mette a disposizione un Mac online che lo
 
 ## Parte A: compilare (gratis)
 1. Crea un account su https://github.com. La password la scegli tu e non va scritta in chat.
-2. Crea un nuovo repository chiamato `artag`: scegli **Private** e lascialo **vuoto**, senza README.
-3. Dai a Claude l'indirizzo del repository e il permesso di inviarci il codice. Si aprirà una finestra del browser per accedere a GitHub.
+2. Il repository esiste già: https://github.com/Sokennn/artag. È **pubblico**: chiunque può leggere codice e documenti, quindi non vanno mai inviati password, chiavi o dati personali.
+3. Claude invia il codice da questo PC, già collegato a GitHub.
 4. Nella pagina del repository apri **Actions**: ogni invio compila l'app ed esegue i test.
 
 **Risultato atteso:** un segno di spunta verde. È possibile che la prima volta sia rosso, perché questo codice non è mai stato compilato: Claude legge l'errore e lo corregge.
 
-**Costo:** un repository privato con il piano gratuito include 12 dollari al mese di uso. Un minuto di Mac costa 0,062 dollari, quindi circa 190 minuti al mese. Un repository pubblico non ha questo limite, ma chiunque vede il codice.
+**Costo:** gratis e senza limite di minuti, perché il repository è pubblico. Se un giorno diventa privato, il piano gratuito copre circa 190 minuti di Mac al mese.
 
 ## Parte B: installare sugli iPhone (99 dollari l'anno)
 1. Aggiorna tutti gli iPhone del gruppo alla **stessa versione di iOS**.
