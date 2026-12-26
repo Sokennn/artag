@@ -15,6 +15,8 @@ Il piano dà per scontato un Mac, che non c'è. Le strade possibili:
 
 **Proposta:** partire con GitHub, che è gratis, e iscriversi ad Apple quando la compilazione funziona. Se in Fase 3 le prove risultano troppo lente, valutare un Mac usato.
 
+**Decisione del 26 dicembre 2026:** nessuna spesa. Si compila su GitHub e si installa con Sideloadly, usando un account Apple creato apposta.
+
 ## Da decidere presto
 
 ### 1. Con l'account gratuito non si arriva a 4 telefoni
