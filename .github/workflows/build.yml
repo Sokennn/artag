@@ -15,7 +15,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-26
+    # Mac Intel: stesso Xcode dei macos-26 con chip Apple, che il 26/12/2026 erano esauriti.
+    runs-on: macos-26-intel
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
